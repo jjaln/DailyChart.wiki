@@ -4,13 +4,13 @@
 [Introduction](https://github.com/jjaln/DailyChart/wiki/Introduction)  
   
 User Guide
-* [Main](https://github.com/jjaln/DailyChart/wiki)  
-* [DashBoard](https://github.com/jjaln/DailyChart/wiki)  
-* [Community](https://github.com/jjaln/DailyChart/wiki)  
-* [Premium](https://github.com/jjaln/DailyChart/wiki)  
-* [Alram](https://github.com/jjaln/DailyChart/wiki)  
+* [Main](https://github.com/jjaln/DailyChart/wiki/Main)  
+* [DashBoard](https://github.com/jjaln/DailyChart/wiki/DashBoard)  
+* [Community](https://github.com/jjaln/DailyChart/wiki/Community)  
+* [Premium](https://github.com/jjaln/DailyChart/wiki/Premium)  
+* [Alram](https://github.com/jjaln/DailyChart/wiki/Alram)  
 
 
-[Members](https://github.com/jjaln/DailyChart/wiki/Introduction)  
+[Members](https://github.com/jjaln/DailyChart/wiki/Members)  
 
 [Demo Video](https://github.com/jjaln/DailyChart/wiki/Introduction)  
