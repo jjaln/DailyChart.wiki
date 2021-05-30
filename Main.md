@@ -27,6 +27,6 @@
 #### 2.3 Coin information
 * Click each coin price, show graph and relative news 
 * Click each News open website, Clip bottom clicked clipping news in database  
-(The graph shows the variation in recent trading history. / Clipping result can see [Dashboard](https://github.com/jjaln/DailyChart/wiki/DashBoard)
+(The graph shows the variation in recent trading history. / Clipping result can see [Dashboard](https://github.com/jjaln/DailyChart/wiki/DashBoard))
 <img width="300" alt="CoinInfo" src="https://user-images.githubusercontent.com/39505929/120102185-c16e3080-c184-11eb-8a49-472e73102d28.png"> 
 <img width="300" alt="ClippingNews" src="https://user-images.githubusercontent.com/39505929/120102311-57a25680-c185-11eb-9e3a-a591a72dad95.png"> 
