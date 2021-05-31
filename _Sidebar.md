@@ -13,4 +13,4 @@ User Guide
 
 [Members](https://github.com/jjaln/DailyChart/wiki/Members)  
 
-[Demo Video](https://github.com/jjaln/DailyChart/wiki/Introduction)  
+[Demo Video](https://www.youtube.com/watch?v=fvwdF-YK9WU)  
